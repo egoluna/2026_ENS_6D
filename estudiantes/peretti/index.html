@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amparo Peretti</title>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+
+  <body>
+
+    <div class="contenedor">
+      <header class="perfil">
+        <img src="recursos/fotos/fotoperfil.jpg.jpeg" alt="Amparo Peretti" class="foto-perfil" />
+        <h1>Amparo Peretti</h1>
+        <p>"La organizadora de la promo"</p>
+      </header>
+      <section class="historia">
+        <div class="texto">
+          <p>Le gusta organizar, proponer ideas y estar detrás de cada detalle para que todo salga bien. Siempre dispuesta a aportar algo para que la promo tenga los mejores planes y momentos.</p>
+          <p>Si hay que organizar algo, seguramente ya está pensando cómo hacerlo.</p>
+        </div>
+        <img src="recursos/fotos/foto-grupal.png" alt="Foto grupal de Amparo con sus amigas" class="imagen-lateral" />
+      </section>
+
+      <section class="podcast">
+        <h2>Te cuento una anécdota</h2>
+        <audio controls>
+          <source src="recursos/audios/anecdota.ogg" type="audio/ogg" />
+          Tu navegador no soporta el audio.
+        </audio>
+      </section>
+
+      <!-- Sección de Pestañas (Tabs) -->
+      <section class="trayectoria-tabs">
+        <div class="tab-buttons">
+          <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+          <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+          <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+        </div>
+
+        <!-- Contenido Jardín -->
+        <div id="jardin" class="tab-content active">
+          <h3>Etapa: Jardín</h3>
+          <p>Mi recorrido escolar comenzó a los 3 años, cuando ingresé al Jardín N.º 906 de General Daniel Cerri. Fue mi primer acercamiento a la escuela, donde empecé a compartir juegos, aprender cosas nuevas y dar mis primeros pasos en esta etapa.</p>
+          <!-- Ejemplo para galería de fotos -->
+          <div class="galeria-etapa">
+            <img src="recursos/fotos/jardin02.jpg" alt="Foto junto a una ventana">
+            <img src="recursos/fotos/jardin03.jpg" alt="Foto frente a un fondo de flores">
+          </div>
+        </div>
+
+        <!-- Contenido Primaria -->
+        <div id="primaria" class="tab-content">
+          <h3>Etapa: Primaria</h3>
+          <p>A los 6 años comencé la primaria en la Escuela N.º 14 de Cerri. Allí pasé una parte muy importante de mi infancia, hice amistades que todavía conservo y viví muchos momentos que hoy recuerdo con cariño. Fue una etapa llena de aprendizajes, juegos y experiencias que forman parte de mi historia.</p>
+          <div class="galeria-etapa">
+            <img src="recursos/fotos/primaria01.jpg" alt="Amparo con su diploma de promesa a la bandera">
+            <img src="recursos/fotos/primaria02.jpg" alt="Dos alumnas con guardapolvos y mochilas">
+          </div>
+        </div>
+
+        <!-- Contenido Secundaria -->
+        <div id="secundaria" class="tab-content">
+          <h3>Etapa: Secundaria</h3>
+          <p>Mi etapa en la secundaria comenzó en Bahía Blanca, donde viví nuevas experiencias y conocí personas que fueron parte de mi crecimiento. En cuarto año elegí la orientación Comunicaciones en la Escuela Normal. Hoy, en sexto año, me llevo amistades, risas y recuerdos inolvidables, especialmente el viaje de egresados a Bariloche, que siempre voy a recordar.</p>
+          <div class="galeria-etapa">
+            <img src="recursos/fotos/secundaria01.jpg" alt="Tres amigas vestidas de blanco frente a un espejo">
+            <img src="recursos/fotos/secundaria02.jpg" alt="Foto del curso en la escuela">
+            <img src="recursos/fotos/secundaria03.jpg" alt="Grupo con buzos rojos festejando con espuma">
+          </div>
+        </div>
+      </section>
+
+      <section class="momentos">
+        <div class="carousel-fade">
+          <div class="slide active">
+            <img src="recursos/fotos/viaje/ida-01.jpeg" alt="Ida - foto 1">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/ida-02.jpeg" alt="Ida - foto 2">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/ida-03.jpeg" alt="Ida - foto 3">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/ida-04.jpeg" alt="Ida - foto 4">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/ida-05.jpeg" alt="Ida - foto 5">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/vuelta-01.jpeg" alt="Vuelta - foto 1">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/vuelta-02.jpeg" alt="Vuelta - foto 2">
+          </div>
+          <div class="slide">
+            <img src="recursos/fotos/viaje/vuelta-03.jpeg" alt="Vuelta - foto 3">
+          </div>
+          <button class="prev">❮</button>
+          <button class="next">❯</button>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+      <section class="preguntas">
+        <h2>Reflexiones del año</h2>
+
+        <div class="acordeon">
+          <button class="acordeon-btn">¿Cuál es tu producto favorito de la cantina?</button>
+          <div class="acordeon-contenido">
+            <p>Mis productos favoritos de la cantina son las medialunas dulces.</p>
+          </div>
+
+          <button class="acordeon-btn">¿Cuál es tu lugar favorito de la escuela?</button>
+          <div class="acordeon-contenido">
+            <p>Mi lugar favorito de la escuela es el SUM.</p>
+          </div>
+
+          <button class="acordeon-btn">¿Qué es lo que más te gustó de la escuela?</button>
+          <div class="acordeon-contenido">
+            <p>La cantina de Migue.</p>
+          </div>
+
+          <button class="acordeon-btn">¿Qué es lo que más vas a extrañar de la escuela?</button>
+          <div class="acordeon-contenido">
+            <p>Estar todos los días con mis amigas.</p>
+          </div>
+          <button class="acordeon-btn">¿Quién es tu profesor/a favorito/a?</button>
+          <div class="acordeon-contenido">
+            <p>Mi profesora favorita es la profesora de matemática Vanesa.</p>
+          </div>
+          <button class="acordeon-btn">¿Cuál es tu materia favorita?</button>
+          <div class="acordeon-contenido">
+            <p>Mi materia favorita es matemática.</p>
+          </div>
+          <button class="acordeon-btn">Si pudieras cambiar algo de tu paso por la escuela, ¿qué cambiarías?</button>
+          <div class="acordeon-contenido">
+            <p>Disfrutar más y no sobreexigirme.</p>
+          </div>
+          <button class="acordeon-btn">¿Qué enseñanzas te llevas del secundario que pensás que te pueden servir para tu
+            futuro?</button>
+            <div class="acordeon-contenido">
+              <p>Que las cosas no siempre salen como uno quiere, pero que todo pasa y todo se resuelve.</p>
+            </div>
+
+          </div>
+        </section>
+
+        <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+      </div>
+
+      <script src="script.js"></script>
+    </body>
+
+  </html>

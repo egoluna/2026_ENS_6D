@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Constanza Parra</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/foto.perfil.png" alt="Constanza Parra" class="foto-perfil" />
+      <h1>Constanza Parra</h1>
+      <p>"La que chamuya"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Coty fue una alumna que apreciaba las clases de los profesores apasionados por su materia, le gustaba mucho literatura, ciudadanìa y detestaba matemàtica.
+          Siempre dispuesto a ayudar y/o defender a algùn compañero que lo necesitara, formò parte de proyectos que nunca fueron finalizados, destacó por siempre hablar en nombre del curso cuando otros no querìan hacerlo.
+          Su sueño es estudiar Derecho/abogacìa.
+        </p>
+      </div>
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>  Los teres en el sum con amigas 💙</li>
+        <li>Los actos organizados</li>
+        <li>El acto de egresados 🎓</li>
+        <li>Compartir proyectos con mis amigas</li>
+      </ul>
+    </section>
+
+    <section class="podcast">
+      <h2>🎧 Mi anécdota para compartir</h2>
+      <audio controls>
+        <source src="recursos/audios/Audio de anècdota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Durante mi etapa en el jardìn fuì a la escuela "San Fransisco de Asis". Recuerdo a muchos de mis compañeros, algunos de ellos siguen siendo mis amigos hoy en dìa. Una anécdota graciosa, es que un día en el jardín me corté el flequillo, y no se dieron cuenta hasta que me fueron a buscar.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/1000303586.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>En la primaria tambièn fuìa al San Fransisco, fue una etapa hermosa para mi. Recuerdo que siempre quería participar como protagonista en los actos escolares, también recuerdo que casi siempre después de la escuela me iba a la casa de alguna amiga. El problema llegó en sexto, cuando comenzó la pandemia, ya que tuve que hacer el último año de primaria virtual. </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/fotoprimaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Durante mis primeros 2 años y medio de secundaria fui a la escuela "Técnica N2", a mediados de tercer año, me llegó la vacante para cambiarme a ciclo, y luego de ciclo vine al Normal. Recuerdo mi secundaria con muchísimo aprecio, ya que me llevo a muchos amigos sumamente valiosos para mí. Sigo siendo amiga de algunos de la técnica, de algunos de Ciclo y obviamente, de muchos del normal. Estoy agradecida de poder haberme llevado tantos recuerdos tan hermosos, saliendo en el corte de jornada de la técnca con mis amigos, haciendo trabajos en ciclo con compañeros, y teniendo las conversaciones mas profundas con mis amigas del Normal.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/1000303591.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+    <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/tiro.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Normalmente paso por el club Tiro Federal en mi camino a la escuela</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/avalem.jpg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Tambien vengo por la calle "Avenida Alem".</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/ciclo.jpg" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cuàl es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Amo demasiado el sandwitch de milanesa y las galletitas crunchips.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuàl es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me gusta mucho el sum, que es un espacio para estudiantes.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que màs te gustò de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Qué es lo que mas vas a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>A mis amigas, los mimos entre clases y los trabajos juntas.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Cuàl fue tu profesor favorito?</button>
+        <div class="acordeon-contenido">
+          <p>Mis frofes favoritos fueron Veronica Tavella, Mauro de Pedro, Mario Ortiz, y Luis Sagasti.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Cuàl fue tu materia favorita?¿Por què?</button>
+        <div class="acordeon-contenido">
+          <p>Mi materia favorita es literatura o las relacionadas al cine, ya que me gusta mucho leer y amo mirar películas.</p>
+        </div>
+         <button class="acordeon-btn">Si pudieras cambiar algo de tu paso por la escuela, què cambiarìas?</button>
+        <div class="acordeon-contenido">
+          <p>Me gustaría no haberme llevado matemática todos los años</p>
+        </div>
+         <button class="acordeon-btn">¿Què enseñanzas te llevas del secundario que pensas que te pueden servir para tu futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que tus compañeros no necesariamente tienen que ser tus amigos, sino que puede haber un compañerismo cordial. También aprendí a trabajar en equipo</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

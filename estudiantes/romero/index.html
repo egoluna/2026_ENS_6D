@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiara Romero</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Foto perfil.png" alt="Kiara Romero" class="foto-perfil" />
+      <h1>Kiara Romero</h1>
+      <p>"Cufa de matematica"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Kiara, delegada del curso, presenté proyectos que la verdad quedaron a medio terminar, le gusta mucho las
+          exactas y espero entrar a la universidad.
+        </p>
+      </div>
+      <img src="recursos/fotos/joda.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="podcast">
+      <h2>Empezando el año mal...</h2>
+      <audio controls>
+        <source src="recursos/audios/audio.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <section class="trayectoria-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+      </div>
+
+      <!-- Contenido Jardín -->
+      <div id="jardin" class="tab-content active">
+        <h3>Etapa: Jardín</h3>
+        <p>Lo facil que era el jardin, a veces extraño esa etapa.</p>
+        <!-- Ejemplo para galería de fotos -->
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín" height="300px">
+          <img src="recursos/fotos/jardin2.jpeg" alt="Foto Jardín" height="300px">
+          <img src="recursos/fotos/jardin3.jpeg" alt="Foto Jardín" height="300px">
+        </div>
+      </div>
+
+      <!-- Contenido Primaria -->
+      <div id="primaria" class="tab-content">
+        <h3>Etapa: Primaria</h3>
+        <p>La verdad que no tengo muchas fotos, pero se que lo difrute mucho con amigas</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria" height="300px">
+        </div>
+      </div>
+
+      <!-- Contenido Secundaria -->
+      <div id="secundaria" class="tab-content">
+        <h3>Etapa: Secundaria</h3>
+        <p>Creo y sin dudarlo que esta, es la mejor etapa de mi vida, tuve problemas y arreglos, confunsiones y amores, pero sobre
+          todo disfrute de la mejor etapa con los mejores compañeros de mi adolescencia, que por siempre voy a extrañar.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/chaucas.jpeg" alt="Foto secundaria" height="250px">
+          <img src="recursos/fotos/lijas.jpeg" alt="Foto secundaria" height="250px">
+          <img src="recursos/fotos/depedro.jpeg" alt="Foto secundaria" height="250px">
+          <img src="recursos/fotos/chicas.jpeg" alt="Foto secundaria" height="250px">
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Sección Camino a casa -->
+    <section class="momentos">
+      <h2>Yendo pa' la school </h2>
+      <div class="carousel-fade">
+        <div class="slide active">
+          <img src="recursos/fotos/fotocasa.jpeg" alt="Momento 1">
+          <div class="caption">
+            <h3>Saliendo pa' la escuela</h3>
+            <p>Siempre lo mismo cada tarde en bahia</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="recursos/fotos/escuela.jpeg" alt="Momento 3">
+          <div class="caption">
+            <h3>Llegando a la escuela</h3>
+            <p>11 de abril y Zapiola</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="recursos/fotos/ultimsa.jpeg" alt="Momento 2">
+          <div class="caption">
+            <h3>Escuela</h3>
+            <p>Los mejores recuerdos con amigos.</p>
+          </div>
+        </div>
+
+
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Mi producto favorito y la comida que me salvo los almuerzos fue el sacramento con jamon, queso y huevo,
+            mortal.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito es la huerta o el passillo de la entrada de jardin, siento que es un lugar muy lindo para
+            disfrutar si no queres estar en lugares con mucha gente.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me gusto mucho que se diera una convivencia mas cercana y unida entre todos, inclusive con los docentes y
+            directivos (Sandra).</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que mas vas a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Las charlas y la constante compañia de amigas en todo momento, y el tener una rutina compartida con las
+            personas mas cercanas a mi.</p>
+        </div>
+
+        <button class="acordeon-btn">Profesor favorito</button>
+        <div class="acordeon-contenido">
+          <p>Mi profesora favorita a muerte es la de matematica (Vanessa Gerter), es mas ella misma me va a entregar el
+            diploma.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es la materia favorita?¿Y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>Mi materia favorita es la matematica, siempre fui buena en las exactas y me gustaria hacer algo en el
+            futuro que incluya a esa materia.</p>
+        </div>
+
+        <button class="acordeon-btn">Si pudieras cambiar algo de tu paso por la escuela ¿Que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>Si bien no cambiaria nada ya que todo lo que hice me trajo hasta aca, pero si daaria el consejo de no
+            siempre tomarse todo tan personal en una etapa que la verdad esta hecha para disfrutas con tus amigos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñanzas te llevas del secundario que pensas que te puede servir para tu
+          futuro</button>
+        <div class="acordeon-contenido">
+          <p>Que si algo esta mal note quedes de brazos cruzados, siempre busca a alguin que te pueeda responder las
+            dudas y te ayude en tus problemas, no siempre las cosas deben de aceptarse tal cual te las dicen.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

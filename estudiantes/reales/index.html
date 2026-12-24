@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Victoria Reales</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/fondo pucca.webp" alt="Victoria Reales" class="foto-perfil" />
+      <h1>Victoria Reales</h1>
+      <p>"No almorce"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Alan fue uno de los alumnos más apasionados por la tecnología y la programación.
+          Siempre dispuesto a ayudar, destacó por su curiosidad y creatividad.
+          Su sueño es estudiar Ingeniería en Sistemas.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>La vida es una</li>
+        <li>Aspirando tinta azul</li>
+        <li>El acto de egresados 🎓</li>
+        <li>Fútbol después de clase ⚽</li>
+      </ul>
+    </section>
+
+
+ <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/estudiante02.m4a" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>La tarta de humita.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El SUM y la biblioteca.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Quien es tu profesor/a favorito/a?</button>
+        <div class="acordeon-contenido">
+          <p>Liz, Vanessa, Mauro DePedro.</p>
+        </div>
+        
+        <button class="acordeon-btn">¿Que es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Las horas libres.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñanzas te llevas del secundario que pensas que te pueden servir para tu futuro?</button>
+        <div class="acordeon-contenido">
+          <p>El medio es el mensaje.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Artes Plasticas.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que mas vas a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El queso.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>Los paros.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
