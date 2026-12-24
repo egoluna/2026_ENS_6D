@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alma Avila</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+         <img src="recursos/fotos/AVILA.png" alt="Alma Avila" class="foto-perfil" />
+      <h1>Alma Avila</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Me llaman alma almi almita... vivo con mis abuelos en cerri y voy a empezar a estudiar tecnicatura en petroleo y gas 
+        <p>
+          Ahora uso uñas largas, mi pelo es de color vino, voy a patin entreno 2 dias a la semana.
+        </p>
+      </div>
+      <img src="recursos/fotos/gtupo.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>vamos a vel de anuel  </li>
+        <li>al golpito de quevedo </li>
+        <li>hijo de volcan de quevedo  </li>
+        <li>te quemaste de anuel y manuel turizo </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>violetta </li>
+        <li>the grey`s anatomy  </li>
+        <li>ratatouille </li>
+        <li>envidiosa  </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-11 at 16.24.32.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Fui al jardin 941, todos mis amigos del jardin siguen siendo mis amigos hoy en dia</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>fui a la primaria n 14 en cerri, conoci nuevos amigos y siguen siendo mis amigos, en la primaria en primer grado conoci a cielo que es hoy mi mejor amiga </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>entre a esta secundaria en 2do año, conocia a un solo amigo, luego hice amigos elegi orientacion, conoci a las chcias que hoy son mis amigas de todos los dias.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/chicas.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/cole.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>me tomo el cole a la vuelta de mi casa</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿quien es tu profesor/a favorito/a?</button>
+        <div class="acordeon-contenido">
+          <p>Mis profes favoritos son Vanesa prof de Matematica,</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugsr creo que es el aula o cuando esta el sol el patio.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más te gustó de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que mas consumo son unas marritas de cereal muy ricas y papas fritas</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugsr creo que es el aula o cuando esta el sol el patio.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más te gustó de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

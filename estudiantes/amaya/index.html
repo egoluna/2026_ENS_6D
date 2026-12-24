@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alan Alvarez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Captura de pantalla 2026-10-22 114522.png" alt="Naomi Amaya" class="foto-perfil" />
+      <h1>Naomi Amaya</h1>
+      <p>la mama del grupo</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Soy una persona simpática, un poco tímida y tranquila. Me gusta escuchar música, ir al gimnasio y pasar tiempo
+          con mis amigas. También me gusta aprender cosas nuevas y disfrutar de mi tiempo libre. Me
+          considero una persona responsable y con ganas de cumplir mis objetivos.
+        </p>
+      </div>
+      <img src="recursos/fotos/WhatsApp Image 2026-12-03 at 11.28.18.jpeg" en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>El viaje a Bariloche 💙</li>
+        <li> el UPD</li>
+        <li>El acto de egresados 🎓</li>
+
+      </ul>
+    </section>
+    <!-- Sección de Pestañas (Tabs) -->
+    <section class="trayectoria-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+      </div>
+
+      <!-- Contenido Jardín -->
+      <div id="jardin" class="tab-content active">
+        <h3>Etapa: Jardín</h3>
+        <p> El jardín es una etapa muy importante de la infancia. Ahi los niños comienzan a aprender, jugar, compartir
+          con otros compañeros y hacer sus primeras amistades. </p>
+        <!-- Ejemplo para galería de fotos -->
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/foto jardin.jpeg" alt="Foto Jardín">
+        </div>
+      </div>
+
+      <!-- Contenido Primaria -->
+      <div id="primaria" class="tab-content">
+        <h3>Etapa: Primaria</h3>
+        <p>La escuela primaria es una etapa importante en la vida de los niños. Allí aprenden a leer, escribir, sumar y
+          muchas cosas más.
+        </p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/foto primaria.jpeg" alt="Foto Primaria">
+        </div>
+      </div>
+
+      <!-- Contenido Secundaria -->
+      <div id="secundaria" class="tab-content">
+        <h3>Etapa: Secundaria</h3>
+        <p>La escuela secundaria es una etapa en la que los adolescentes aprenden nuevos conocimientos y comienzan a
+          prepararse para el futuro. También hacen amistades, viven nuevas experiencias, descubren sus gustos y aprenden
+          a ser más independientes y responsables.</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/foto secundaria.jpeg" alt="Foto Secundaria">
+        </div>
+      </div>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Mi anecdota</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Mi producto favorito es el sacramento.</p>
+        </div>
+
+        <button class="acordeon-btn">¿cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>mi lugar favorito es la biblioteca.</p>
+        </div>
+
+        <button class="acordeon-btn">¿que es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>lo que mas me gusto fue mi grupo de amigas.</p>
+        </div>
+      </div>
+    </section>
+    <div class="acordeon">
+      <button class="acordeon-btn">¿que es lo que mas vas a extrañar de la escuela?</button>
+      <div class="acordeon-contenido">
+        <p>Lo que mas voy a extrañar son mis amigas.</p>
+      </div>
+
+      <button class="acordeon-btn">¿quien es tu profesor/a favorito/a?</button>
+      <div class="acordeon-contenido">
+        <p>mi profesora favorita es la de matematica.</p>
+      </div>
+
+      <button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+      <div class="acordeon-contenido">
+        <p>Mi materia favorita es matematica.</p>
+      </div>
+      <button class="acordeon-btn">¿si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+      <div class="acordeon-contenido">
+        <p>Cambiaria las primera amistad que tuve.</p>
+      </div>
+
+      <button class="acordeon-btn">¿que enseñanzas te llevas del secundario que pensas que te pueden servir para tu
+        futuro?</button>
+      <div class="acordeon-contenido">
+        <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+      </div>
+    </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
