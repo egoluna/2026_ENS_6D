@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bautista Gutierrez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Img bag final.png" alt="Bautista Gutierrez" class="foto-perfil" />
+      <h1>Bautista Gutierrez</h1>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Considero que fui un alumno decente rozando lo decadente en torno a lo academico, igualmente creo haber sido buen compañero cuando se necesito. Destaco de este ciclo particularmente mis charlas con las auxiliares/preceptoras.
+        </p>
+      </div>
+      <img src="recursos/fotos/img esc.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>La semana de bariloche </li>
+        <li>El proyecto de el anuario (en programacion) </li>
+        <li>El acto de la entrega de diplomas </li>
+        <li>Las clases de educacion fisica </li>
+      </ul>
+    </section>
+
+    <section class="podcast">
+      <h2>🎧 Mi mensaje para mis compañeros</h2>
+      <audio controls>
+        <source src="recursos/audios/Audiobg.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+    <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloB')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'cicloS')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <div id="cicloB" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo basico.jpeg" alt="Foto Ciclo Básico" style="max-width: 600px;">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="cicloS" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/ciclo superior.jpeg" alt="Foto Ciclo Superior" style="max-width: 600px;">
+    </div>
+  </div>
+</section>
+
+<section class="momentos">
+            <h2>Mi recorrido</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/punto de salida.jpeg" alt="Foto 1">
+                
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/direccion zelarrayan.jpeg" alt="Foto 2">
+              </div>
+
+              <div class="slide">
+                <img src="recursos/fotos/bajada.jpeg" alt="Foto 3">
+              </div>
+
+              <div class="slide">
+                <img src="recursos/fotos/cruce a 19 de mayo.jpeg" alt="Foto 4">
+                
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/cruce a zapíola.jpeg" alt="Foto 5">
+              </div>
+
+              <div class="slide">
+                <img src="recursos/fotos/esquina cajero.jpeg" alt="Foto 6">
+              </div>
+              
+              <div class="slide">
+                <img src="recursos/fotos/escuela.jpeg" alt="Foto 7">
+              </div>
+
+              <button class="prev">❮</button>
+              <button class="next">❯</button>
+            </div>
+</section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Pimpong de preguntas</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>La yerba</p>
+        </div>
+
+        <button class="acordeon-btn">¿Lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Pasillo 6to D- 6to C</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Los profesores</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que mas vas a extrañar?</button>
+        <div class="acordeon-contenido">
+          <p>El tiempo libre sin culpa</p>
+        </div>
+
+        <button class="acordeon-btn">¿quien es tu profesor/a favorito/a?</button>
+        <div class="acordeon-contenido">
+          <p>Mauro de Pedro</p>
+        </div>
+
+        <button class="acordeon-btn">¿cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Cultura y esteticas contemporaneas</p>
+        </div>
+
+        <button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>Los paros, algo menos hubiera estado bien</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñanzas te llevas del secundario que pensas que te pueden servir para tu futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Principalmente la perceverancia y el hacer las cosas bien a la primera para no repetirlas</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

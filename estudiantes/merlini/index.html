@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lara Merlini</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/foto perfil.png" 
+      alt="Lara Merlini" 
+      class="foto-perfil" />
+      <h1>Lara Merlini</h1>
+      <p></p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Soy Lara Merlini y empecé la secundaria en 2021, entre burbujas y semanas alternadas de clases. 
+          Hoy me llevo un montón de recuerdos: el viaje a Bariloche, los mates, las charlas y los momentos compartidos con mis compañeros. 
+          Si hay algo que me caracteriza, es encontrar la manera de salvar las materias a último momento. 
+          Después de tantos años, lo que más voy a extrañar es ese tiempo juntos.
+        </p>
+      </div>
+      <img src="recursos/fotos/foto curso.jpeg" 
+      alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>El viaje a Bariloche 💙</li>
+        <li>Las tardes de mates</li>
+        <li>La cantina explotada porque toco el timbre</li>
+        <li>Las peliculas en la clase de DePedro</li>
+      </ul>
+    </section>
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Buenos Aires - TINI</li>
+        <li>Por si mañana no estoy - Omar Courtz</li>
+        <li>Anuel AA</li>
+        <li>Bad Bunny</li>
+      </ol>
+    </section>
+
+    <section class="intereses">
+      <h2>Mis películas y series que he mirado</h2>
+      <ol>
+        <li>Games of Thrones</li>
+        <li>The Vampires Diaries</li>
+        <li>Orgullo y Prejuicio</li>
+        <li>Como entrenar a tu dragón</li>
+      </ol>
+    </section>
+
+    <section class="podcast">
+      <h2>🎧 Les cuento una anécdota...</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- ETAPAS ESCOLARES -->
+    <section class="trayectoria-tabs">
+      <h2>Mi recorrido por la escuela</h2>
+
+      <div class="tab-buttons">
+        <button type="button" class="tab-btn active"
+                onclick="abrirEtapa(event, 'jardin')">
+          Jardín
+        </button>
+
+        <button type="button" class="tab-btn"
+                onclick="abrirEtapa(event, 'primaria')">
+          Primaria
+        </button>
+
+        <button type="button" class="tab-btn"
+                onclick="abrirEtapa(event, 'secundaria')">
+          Secundaria
+        </button>
+      </div>
+
+      <div id="jardin" class="tab-content active">
+        <h3>Mi etapa en el jardín</h3>
+        <p>Cuando iba al jardín, era tan chiquita que muchas veces me quedaba dormida. Cuando mi mamá llegaba a buscarme y preguntaba dónde estaba, la respuesta era siempre la misma: «Está durmiendo».
+          Me llevaban a un sector parecido a una preceptoría, donde había dos cunas, una arriba de la otra. Yo dormía en la de arriba, y mi mamá me alzaba y me llevaba a casa sin que me despertara.</p>
+        <img src="recursos/fotos/jardin.jpg" alt="Lara en el jardín">
+      </div>
+
+      <div id="primaria" class="tab-content">
+        <h3>Mi etapa en la primaria</h3>
+        <p>En la primaria iba a la escuela Juan José Paso con mi hermana, que era más grande que yo. Cuando ella estaba en sexto, su curso salía antes que el mío, así que yo me sumaba a su fila para salir juntas y que nos buscaran en el mismo lugar.
+        Nos subíamos al auto y muchas veces nos quedábamos dormidas hasta llegar a casa. Después, mientras almorzábamos, mirábamos en la tele el capítulo repetido de Violetta. Es uno de los recuerdos más lindos que tengo de esa época.</p>
+        <img src="recursos/fotos/primaria.jpg" alt="Lara en la primaria">
+      </div>
+
+      <div id="secundaria" class="tab-content">
+        <h3>Mi etapa en la secundaria</h3>
+        <p>Arranqué la secundaria en 2021, cuando todavía teníamos restricciones por la pandemia. Estábamos divididos en burbuja 1 y burbuja 2: una semana íbamos a la escuela y la otra nos tocaba quedarnos en casa. Entre los cambios y la organización, fue un comienzo bastante caótico.
+          La secundaria me cambió la vida desde primer año. Empecé tratando de entender cómo funcionaban las burbujas y, unos años después, apareció la inteligencia artificial y volvió a cambiar todo. Entre una cosa y la otra, ¡no hubo un año tranquilo!</p>
+        <img src="recursos/fotos/secundario.jpeg" alt="Lara en la secundaria">
+      </div>
+    </section>
+
+    <!-- MI CAMINO A LA ESCUELA -->
+    <section class="camino">
+      <h2>Mi camino a la escuela</h2>
+
+      <div class="camino-carrusel">
+
+        <div class="camino-slide active">
+          <img src="recursos/fotos/parada.jpeg"
+              alt="El comienzo de mi recorrido a la escuela">
+
+          <div class="camino-caption">
+            <h3>El comienzo del recorrido</h3>
+            <p>Por acá empieza mi camino a la escuela.</p>
+          </div>
+        </div>
+
+        <div class="camino-slide">
+          <img src="recursos/fotos/bajada.jpeg"
+              alt="Una parte de mi camino a la escuela">
+
+          <div class="camino-caption">
+            <h3>En el camino</h3>
+            <p>La parada en la que tengo que bajar todos los dias.</p>
+          </div>
+        </div>
+
+        <div class="camino-slide">
+          <img src="recursos/fotos/entrada.jpg"
+              alt="La llegada a la escuela">
+
+          <div class="camino-caption">
+            <h3>Llegando a la escuela</h3>
+            <p>El destino de tantas mañanas y tantos recuerdos.</p>
+          </div>
+        </div>
+
+        <button type="button" class="camino-prev"
+                aria-label="Foto anterior">❮</button>
+
+        <button type="button" class="camino-next"
+                aria-label="Foto siguiente">❯</button>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Ping Pong de preguntas</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual era tu producto preferido de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p> Mi producto favorito de la cantina es el sacramento tosatado con huevo frito.</p>
+        </div>
+        
+        <button class="acordeon-btn">Lugar favorito de la escuela</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito de la escuela es la cantina.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que mas me gusto de la escuela fueron las clases de matematica donde se 
+            compartia con la profesora y nos preparabamos para el viaje de fin de curso.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que mas vas a extrañar?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que mas voy a extrañar son los mates y el tiempo compartido .</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que menos me gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que menos me gusto de la escuela fueron los paros y la mala rutina.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué aprendiste de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Siento que con los paros, las disputas y que la política influya tanto, me preparó para la vida.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Qué consejo le darias a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>El consejo que les daria es "No llores porque terminó, sonreí porque sucedió".</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

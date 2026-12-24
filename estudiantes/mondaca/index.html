@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonidas Mondaca</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Leonidas Mondaca</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Hola soy Leonidas Mondaca, un estudiante apasionado por el aprendizaje y la exploración de nuevas ideas.
+        </p>
+        <p>
+          Me encanta la música, el cine y la lectura, y siempre estoy buscando formas de expandir mis conocimientos y habilidades.
+        </p>
+      </div>
+      <img src="recursos/fotos/oso polar.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>praticio rey </li>
+        <li>sade </li>
+        <li>drake </li>
+        <li>sandro </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>pulp fiction </li>
+        <li>memento </li>
+        <li>who am i </li>
+        <li>coco </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/ancedota.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>me acuerdo que el ultimo dia del jardin se hizo un sorteo de una torta gigante y sali ganador</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>en la primaria me acuerdo mucho de jugar a la matanza</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>en la secundaria lo que mas pude aprender fue a formar mis pensamientos criticos propios</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/primera parada.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué color te gusta más?</button>
+        <div class="acordeon-contenido">
+          <p>mi color preferido es el amarillo</p>
+        </div>
+         <button class="acordeon-btn">¿Café, mate, té o qué tomas apenas te levantas?</button>
+        <div class="acordeon-contenido">
+          <p>mi bebida preferida es el té</p>
+        </div>
+         <button class="acordeon-btn">¿Plan tranquilo en casa o salir a dar una vuelta?</button>
+        <div class="acordeon-contenido">
+          <p>me gusta pasar el día en casa leyendo un buen libro</p>
+        </div>
+         <button class="acordeon-btn">¿Salado o dulce cuando no sabes qué comer?</button>
+        <div class="acordeon-contenido">
+          <p>prefiero lo dulce</p>
+        </div>
+        <button class="acordeon-btn">¿Prefieres calor o frío?</button>
+        <div class="acordeon-contenido">
+          <p>prefiero el frío</p>
+        </div>
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>aprendí mucho sobre mí mismo y sobre cómo trabajar con los demás.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>El consejo que más me gustaría dar es que aprovechen cada momento y no tengan miedo de cometer errores, ya que son parte del aprendizaje.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates en el recreo y las charlas con mis amigos después de clase.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

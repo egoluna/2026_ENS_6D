@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lautaro Gavilán</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Gavilàn (Yo).png" alt="Lautaro Gavilán" class="foto-perfil" />
+      <h1>Lautaro Gavilán</h1>
+      <p>"El prog del grupo"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Toca el bajo
+        </p>
+      </div>
+      <img src="recursos/fotos/Secundaria.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>Esa hora libre</li>
+        <li>La otra hora libre</li>
+        <li>Y la otra hora libre</li>
+        <li>Y la otra hora libre</li>
+      </ul>
+    </section>
+
+  <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p></p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Sin título.png" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Una vez le dijimos a una compañera que prostituta significaba tener fama y dinero, y un rato despues la compañera fue con la profesora y le dijo que de grande queria ser prostituta.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Primaria.png" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Escondí una bolsita con marihuana con el nombre de una preceptora en algún lugar del jardín y hasta ahora nadie se dió cuenta</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Secundaria 2.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+    <section class="podcast">
+      <h2>Anécdota</h2>
+      <audio controls>
+        <source src="recursos/fotos/Solo.mp3.mp4.mp5.m4a" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Preguntas</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>El menú del dia</p>
+        </div>
+
+        <button class="acordeon-btn">Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El sum de toda la vida</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más te gustó de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Que enseña a pensar</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más vás a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Las horas libres</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que menos te gustó?</button>
+        <div class="acordeon-contenido">
+          <p>Nada</p>
+        </div>
+
+        <button class="acordeon-btn">Quien es tu profesor favorito?</button>
+        <div class="acordeon-contenido">
+          <p>Alejandro de historia del arte</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Eximido de inglés</p>
+        </div>
+
+        <button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que seria?</button>
+        <div class="acordeon-contenido">
+          <p>Nada, fue divertido </p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñanzas te llevás del secundario que pensás que te puedan servir para el futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que me quedó de las clases</p>
+        </div>
+
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
