@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isabella Ciamparella</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Diseño sin título.png" alt="Isabella Ciamparella" class="foto-perfil" />
+      <h1>Isabella Ciamparella</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+         fui al don bosco desde los 5 años hasta los 14, fue una escuela en la q hice amigos pero al mismo tiempo que no la pase muy bien q digamos, en 2023 me llaman y me dicen que habia una vacante para entrar al ciclo y sin pensar acepte, no me costo adaptarme porque me hice amigos bastabte rapido, algunos con los q sigo teniendo contacto hoy en dia y otros no tanto, y despues a partir de 4to conoci a las q son mis amigas d hoy en dia
+        </p>
+        <p>
+    
+        </p>
+      </div>
+      <img src="recursos/fotos/WhatsApp Image 2026-11-26 at 11.29.20 (1).jpeg"en clase" class="imagen-lateral" />
+    </section>
+
+
+    
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ol>
+        <li>el viaje a bariloche</li>
+        <li>upd </li>
+        <li>entrega de diploma</li>
+        <li>horas libres </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp-Ptt-2026-12-03-at-10.44.55.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>El jardin que yo recuerde fue una etapa basante linda, y varios con los q fui en el jardin siguieron conmigo en la primaria</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-11-26 at 11.29.03 (2).jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>En la primaria fue una etapa linda en la que conoci bastante gente y entre esos mi mejor amiga de hoy en dia...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-11-26 at 11.29.03 (1).jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Y finalmente lleguue a la secundaria, de las etapas que mas me duele dejar atras, pero en la que mas disfrute y no me arrepiento de haber conocido a nadie
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-11-26 at 11.29.21 (1).jpeg"  alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Mi producto favorito es o las cross o el sacra tostado.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito de la escuela es el soom, pq esta fresquito y por lo general en la escuela siempre hace calor.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Las horas libres, el escuchar musica, los trabajos que haciamos juntas.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Yo creo que a mis amigas y el vernos todos los dias todo el tiempo.</p>
+        </div><button class="acordeon-btn">¿quien es tu profesor favorito?</button>
+        <div class="acordeon-contenido">
+          <p>Mis profes favoritos son veronica tavella y la profe de matematica de este año.</p>
+        </div><button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Mi materia favorita es matematica pq se me hace bastante facil.</p>
+        </div><button class="acordeon-btn">¿que enseñanzas te llevas del secundario que pensas que te pueden servir para tu futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Yo creo que me la secu me enseño a aprender a valorar mas los momentos y disfrutar el presente.</p>
+        </div><button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>Cambiaria el hacerme mas amigas de algunas personas antes de terminar.</p>
+         
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
