@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Josefina de la Aceña Morales</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/FOTO PERFIL JO.png" alt="Josefina de la Aceña" class="foto-perfil" />
+      <h1>Josefina de la Aceña</h1>
+      <p>"Me gusta que me digan jo, soy de cancer, hice equitacion y patin y me gustan mucho las nutrias y hurones <3"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Foto del PDP
+        </p>
+      </div>
+      <img src="recursos/fotos/pdp.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>Cuando jugabamos voley en educacion fisica</li>
+        <li>Cuando me dolia la panza de la risa por estar con mis amigas</li>
+        <li>Las clases recreativas de filosofia</li>
+        <li>Tomar mates en clases con mis amigos</li>
+      </ul>
+    </section>
+
+    <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Jardin: Abula Aurea.
+      En esta foto estoy con mi hermana Solana que de regalo por mi egreso del jardin me regalo un librito</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Primaria: Colegio Martin Miguel de Guemes. En esta foto estamos mi mama y yo con mi certificado de promesa a la bandera en 4to de primaria</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Secundario: La pequeña obra (ISMA) 2021-2025 y en la Escuela Normal Superior (ENS) 2025-2026. En esta foto estoy con mis compañeras de secundario en nuestro ultimo primer dia</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+  <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi curso en el PDP </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/pdp.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Nuestro pdp</h3>
+                  <p>Nuestro primer día siendo promo</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/abuela coty 2.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Día de la tradición</h3>
+                  <p>Día de la tradición con los abuelos de una compañera.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/bengalas.jpeg" alt="Momento 3">
+              <div class="caption">
+                  <h3>Nuestro upd</h3>
+                  <p>Nuestro último primer día en la secundaria</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+      
+      </audio>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Ping Pong de preguntas</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué te gusta mas de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>Me gusta mucho la variedad de menus que hay.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué lugar de la escuela te gusta mas?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito es el SUM.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que mas te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me gustó mucho el grupo de amigos que hice.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que menos te gusto?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que menos me gustó fue el tema de que haya habido tanto paro y las integradoras.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Que es lo que más vás a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que más voy a extrañar es a mis amigos y a la profe de informatica y matematica.</p>
+        </div>
+      
+        <button class="acordeon-btn">¿Quien es tu profesor/a favorito/a?</button>
+        <div class="acordeon-contenido">
+          <p>Mis profesoras favoritas son la de matemática y la de informática.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Mi materia favorita es matemática.</p>
+        </div>
+
+           <button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>A pesar de los malos momentos que hubieron siento que no cambiaria nada porque todo fue un aprendizajeS.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Que enseñanzas te llevas del secundario que pensas que te pueden servir para tu futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Me quedó la enseñanza de que si tenes un buen grupo de amigos todo se hace mas facil.</p>
+        </div>
+
+
+       
+      </div>
+    </section>
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

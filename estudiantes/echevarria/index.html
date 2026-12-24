@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mora Echevarria</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/cdv_photo_1792680324_20261022114524-removebg-preview.png" alt="Mora" class="foto-perfil" />
+      <h1>Mora Echevarria</h1>
+      <p>"Artista y música del grupo"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Mora (Ems), siempre optimista y con ganas de escuchar música.
+        </p>
+      </div>
+      <img src="recursos/fotos/cdv_photo_1796307838_20261203112358.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>Aprobar todo en el primer cuatrimestre 💙</li>
+        <li>ver por primera vez los murales🖥️</li>
+        <li>Conocer a Sagasti 🎓</li>
+        <li>Ir a la cortada desp de clase </li>
+      </ul>
+    </section>
+
+    <section class="podcast">
+      <h2>🎧 Mi mensaje para mis compañeros</h2>
+      <audio controls>
+        <source src="recursos/audios/ringtones-super-mario-bros.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+    <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-01 at 17.30.30.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cdv_photo_1795704341_20261126114541.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cdv_photo_1792680324_20261022114524.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+ <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/Bahía_Blanca-_cabrera.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3></h3>
+                  <p></p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/shoppin.jpg" alt="Momento 2">
+              <div class="caption">
+                  <h3></h3>
+                  <p></p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/d6da2b301c319c2e873594db972abed6.jpeg" alt="Momento 3">
+              <div class="caption">
+                  <h3></h3>
+                  <p></p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí a estudiar de verdad.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>La secundaria termina, y la vida es mucho mas que ella</p>
+        </div>
+
+        <button class="acordeon-btn">¿qué clase te gusta más?</button>
+        <div class="acordeon-contenido">
+          <p>Comunicación alternativa con de pedro </p>
+        </div>
+          <button class="acordeon-btn">¿Valió la pena?</button>
+        <div class="acordeon-contenido">
+          <p>Definitivamente</p>
+        </div>
+  <button class="acordeon-btn">¿que espacio te gusta mas?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito de la escuela es el sum</p>
+        </div>
+        <button class="acordeon-btn">¿Qué  compañero vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>A Coty parra <3 </p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

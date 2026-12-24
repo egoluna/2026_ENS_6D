@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bautista Diaz</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Diaz.png" alt="Bautista Diaz" class="foto-perfil" />
+      <h1>Bautista Diaz</h1>
+      <p>"El programador del grupo 💻 y genio de hacer perder el juego a la gente promedio"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Bautista fue uno de los alumnos más apasionados por la tecnología y la programación.
+          Siempre dispuesto a ayudar, destacó por su curiosidad y creatividad.
+          Su sueño es estudiar Ingeniería en electronica.
+        </p>
+      </div>
+      <img src="recursos/fotos/Mi casa.jpeg"en clase" class="imagen-lateral" />
+    </section>
+
+
+
+
+
+
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>El viaje a Bariloche 💙</li>
+        <li>conocer a tanta gente nueva</li>
+        <li>El acto de egresados 🎓</li>
+        <li>jugar en clase y tirarle de los pelos a mi mejor amigo</li>
+      </ul>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+
+    <section class="podcast">
+      <h2>🎧 Mi mensaje para mis compañeros</h2>
+      <audio controls>
+        <source src="recursos/audios/anectdota 451.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>pin pon de preguntas</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿cuàl era tu producto preferido de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>El sacramento con huevo por ser rico y barato.</p>
+        </div>
+
+        <button class="acordeon-btn">¿cuàl es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El sum porque es un lugar donde jugamos, comemos, hacemos tareas etc.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué es lo que màs te gusto de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me gustò mucho que se ve que a los profesores les gusta su trabajo y como hablan con los alumnos </p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñansas te llevas del secundario?</button>
+        <div class="acordeon-contenido">
+          <p>Como enseñansas ninguna más que entregar y pensar, porque los temas nos los olvidamos pero me voy a llevar como expresarme con los demás y como ser como persona, en si ya sabia, pero mejore mucho en ese aspecto. Gracias.</p>
+        </div>
+
+        <button class="acordeon-btn">¿que te gusta de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Lo grande y todo lo que tiene, pero sobre todo la sala silenciosa de la biblioteca con el aire.</p>
+        </div>
+
+        <button class="acordeon-btn">¿te caen bien los profesores?</button>
+        <div class="acordeon-contenido">
+          <p>Se ve la mayoria ama su trabajo excepto algunos que quieren jubirlase, pero nos tienen mucha paciencia.</p>
+        </div>
+
+        <button class="acordeon-btn">¿cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>biologia en cuarto.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más vas a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Sin duda a mis profesores y compañeros, nunca conoci gente tan piola y agradable.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
