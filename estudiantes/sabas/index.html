@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucia Sabas</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/yope.jpeg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Luchi Sabas</h1>
+      <p>"La Arquerita"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          La futbolista del grupo, estos seis años fueron hermosos. Llenos de risas, nueva gente, etapas hermosas,
+          cambios buenos y tambien dolorosos, recuerdos compartidos, sonrisas, tereres, mates y charlas demasiado
+          largas.
+          Ahora que todo esto acaba no puedo evitar sentirme inmensamente feliz y nostalgica, cada una de las personas
+          que me rodean son muy importantes, cada momento que pasa y se que sera el ultimo vivido de esta manera, y no
+          quiero
+          que esto acabe tan rápido, quiero que las charlas sean eternas,que dar paseos en los pasillos con cate no
+          acaben nunca, ni los mates de leo y las risas con tati, tampoco los trabajos en grupo con vicko y ali,ni las
+          charlas de
+          musica con lauti ni las boludeces que hace bauti. Porque cada una de estas cosas son mi dia cotidiano, me
+          llenan de alegria y me recuerdan el porque los elijo siempre. Que suerte tan hermosa fue conocer a todos
+          ellos, y espero
+          que el destino nos tenga muchos más años juntos porque con ustedes logre algo imposible, una cotidianidad, una
+          rutina y una familia tan linda que solo me queda agradeecerles.
+          Gracias amigos, hermanos, gracias mi segunda familia, ustedes me llenan el alma y eso es todo lo que quiero el
+          resto de mi vida.</p>
+      </div>
+      <img src="recursos/fotos/grupooooo.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>El campamento a sierra</li>
+        <li>Las tardes de tereres y juegos</li>
+        <li>El acto de egresados 🎓</li>
+        <li>Estar juntos para hacer todo</li>
+      </ul>
+    </section>
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Goo Goo Dolls-Iris</li>
+        <li>Love in The Dark-Adele</li>
+        <li>Mi Vida Entera-Morat</li>
+        <li>Hasta el Fin del Mundo-Ela Taubert</li>
+      </ol>
+    </section>
+
+    <!-- Sección de Pestañas (Tabs) -->
+    <section class="trayectoria-tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+        <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+      </div>
+
+      <!-- Contenido Jardín -->
+
+      <div id="jardin" class="tab-content active">
+        <h3>Etapa: Jardín</h3>
+        <p>Crecimos soñando ser grandes, siempre juntos, nuestra amistadrecien empieza...</p>
+        <!-- Ejemplo para galería de fotos -->
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/El Jardin,Leo y Yo.jpeg" alt="Foto Jardín">
+        </div>
+      </div>
+
+      <!-- Contenido Primaria -->
+      <div id="primaria" class="tab-content">
+        <h3>Etapa: Primaria</h3>
+        <p>Hasta ahora estamos haciendo todo juntos, somos mejores amigos...</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/Leo y yope en la primaria.jpeg" alt="Foto Primaria">
+        </div>
+      </div>
+
+      <!-- Contenido Secundaria -->
+      <div id="secundaria" class="tab-content">
+        <h3>Etapa: Secundaria</h3>
+        <p>Hicimos todo juntos y ahora la vida nos separa los caminos, que lindo haber caminado todos estos años juntos,
+          ahora y siempre hermanos...</p>
+        <div class="galeria-etapa">
+          <img src="recursos/fotos/El campamento y Leo en el colectivo.jpeg" alt="Foto Secundaria">
+        </div>
+      </div>
+    </section>
+
+
+    <section class="podcast">
+      <h2>🎧 Mi loca anecdota</h2>
+      <audio controls>
+        <source src="audio/anecdota.mp4" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- Sección Camino a casa -->
+    <section class="momentos">
+      <h2>Mi camino a la escuela.. </h2>
+      <div class="carousel-fade">
+        <div class="slide active">
+          <img src="recursos/fotos/mi parada.png" alt="Momento 1">
+          <div class="caption">
+            <h3>Parada de colectivo</h3>
+            <p>Cada mañana...</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+          <div class="caption">
+            <h3>Escuela</h3>
+            <p>11 de abril y Zapiola.</p>
+          </div>
+        </div>
+        <div class="slide">
+          <img src="recursos/fotos/el summ.jpeg" alt="Momento 3">
+          <div class="caption">
+            <h3>mi lugar fav en la escuela</h3>
+            <p>el summm</p>
+          </div>
+        </div>
+
+
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Cual es tu producto favorito de la cantina?</button>
+        <div class="acordeon-contenido">
+          <p>El alfajor Block, uff que alfajor del bien.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El sum y el patio.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que enseñansa le dejarias a quienes vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no se arrepientan de nada, ni de sus decisiones tomadas, ni de aquellas decisiones que el destino tomo
+            por ustedes, cada paso
+            que den que sea firme a pesar de los temores y la incertidumbre, jamas pierdan la sonrisa, ser felices
+            aunque sea un rato con quienes
+            aman les puede llenar el alma. Y atrevanse a todo sin miedo a las consecuencias, la vida solo es una y deben
+            vivirla para aprender de
+            los errores que cometan.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más vás a extrañar de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates de leo, las risas con vicko, las charlas con ali y pasar las tardes con mis amigos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Quien es tu profesor/a favorito/a?</button>
+        <div class="acordeon-contenido">
+          <p>Veronica Tavella, Veronica Suarez y Marito Ortiz</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que es lo que más te gustó de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Haber logrado viajar a mar del plata para jugar los bonaerenses.</p>
+        </div>
+        <button class="acordeon-btn">¿Cual es tu materia favorita?</button>
+        <div class="acordeon-contenido">
+          <p>Quimica y Edicación Física.</p>
+        </div>
+        <button class="acordeon-btn">¿Si pudieras cambiar algo de tu paso por la escuela, que cambiarias?</button>
+        <div class="acordeon-contenido">
+          <p>Yo no cambiaria nada, lo que me toco por gusto o no, los cambios que recibi, la gente que logre conocer,
+            todas esas
+            cosas que sucedieron en estos 6 años me vinieron a eneñar, a ver y a percibir todo distinto y eso es lo que
+            me convierte en
+            la versión que soy hoy. No me arrepiento de ningun paso que di, ni los que di con miedo e insertidumbre, ni
+            esos que di sabiendo
+            lo que podia pasar .</p>
+        </div>
+        <button class="acordeon-btn">¿Que enseñansas te llevas del secundario que pensas que pueden servir en tu
+          futuro?</button>
+        <div class="acordeon-contenido">
+          <p>Que cambiar apesar del miedo nunca esta mal, que las personas que te rodean son un reflejo de la hermosa
+            alma y persona que somos, de quienes te rodeas
+            es como te va a ir y que una ayuda siempre es buena a pesar de no quererla, pedirla o aceptarla.</p>
+        </div>
+
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
